@@ -224,3 +224,6 @@ __marimo__/
 
 # MacOS specific
 .DS_Store
+
+# Coursework data files
+data/
