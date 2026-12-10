@@ -1,0 +1,36 @@
+dip_noise0.02: peak of mean curve at step 1500 (22.52 dB), mean of own peaks = 1478
+  0001: peak at step 1170 (22.25 dB)
+  0002: peak at step 1370 (19.87 dB)
+  0003: peak at step 1890 (22.77 dB)
+  0004: peak at step 1550 (27.80 dB)
+  0005: peak at step 1410 (19.98 dB)
+dip_noise0.05: peak of mean curve at step 605 (21.78 dB), mean of own peaks = 615
+  0001: peak at step 335 (21.95 dB)
+  0002: peak at step 530 (19.45 dB)
+  0003: peak at step 620 (21.98 dB)
+  0004: peak at step 710 (26.50 dB)
+  0005: peak at step 880 (19.43 dB)
+dip_noise0.1: peak of mean curve at step 290 (20.86 dB), mean of own peaks = 275
+  0001: peak at step 185 (21.62 dB)
+  0002: peak at step 270 (18.86 dB)
+  0003: peak at step 305 (20.82 dB)
+  0004: peak at step 245 (25.30 dB)
+  0005: peak at step 370 (18.59 dB)
+inr_noise0.02: peak of mean curve at step 218 (22.35 dB), mean of own peaks = 252
+  0001: peak at step 370 (22.34 dB)
+  0002: peak at step 280 (19.82 dB)
+  0003: peak at step 296 (22.63 dB)
+  0004: peak at step 160 (27.57 dB)
+  0005: peak at step 154 (19.54 dB)
+inr_noise0.05: peak of mean curve at step 100 (21.71 dB), mean of own peaks = 106
+  0001: peak at step 76 (21.96 dB)
+  0002: peak at step 146 (19.49 dB)
+  0003: peak at step 140 (21.97 dB)
+  0004: peak at step 64 (26.34 dB)
+  0005: peak at step 106 (19.17 dB)
+inr_noise0.1: peak of mean curve at step 52 (20.73 dB), mean of own peaks = 61
+  0001: peak at step 44 (21.46 dB)
+  0002: peak at step 74 (18.97 dB)
+  0003: peak at step 74 (20.99 dB)
+  0004: peak at step 34 (24.77 dB)
+  0005: peak at step 78 (18.29 dB)
